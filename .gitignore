@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/target/
+backend/.mvn/
+
+# Build outputs
+frontend/dist/
+frontend/build/
+backend/target/
+*.class
+*.jar
+*.war
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Spring Boot
+backend/HELP.md
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# H2 Database files (if using file-based)
+*.mv.db
+*.trace.db
+
+# Exclude everything except project files
+/*
+!frontend/
+!backend/
+!.gitignore
+!README.md
+!QUICK_START.md
+!PROJECT_STATUS.md
+!VISUAL_SUMMARY.md
+!PROJECT_FILES.md
+!SETUP_STATUS.md
+!GITHUB_SETUP.md
+!test_project.sh
+!push_to_github.sh
+!.vscode/
+
