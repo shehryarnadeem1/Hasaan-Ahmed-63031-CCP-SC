@@ -13,7 +13,8 @@ backend/target/
 *.war
 
 # IDE
-.vscode/
+.vscode/extensions/
+.vscode/argv.json
 .idea/
 *.iml
 *.ipr
