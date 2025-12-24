@@ -80,6 +80,7 @@ public class StudentManagementSystem {
     
     /**
      * Add a new student to the system
+     * Feature implemented by Hasaan Ahmed
      */
     private static void addStudent() {
         System.out.println("\n--- Add New Student ---");
