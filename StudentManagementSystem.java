@@ -80,6 +80,7 @@ public class StudentManagementSystem {
     
     /**
      * Add a new student to the system
+     * Feature implemented by Hasaan Ahmed
      */
     private static void addStudent() {
         System.out.println("\n--- Add New Student ---");
@@ -113,6 +114,7 @@ public class StudentManagementSystem {
     
     /**
      * View all students in the system
+     * Feature implemented by Hasaan Ahmed
      */
     private static void viewAllStudents() {
         System.out.println("\n--- All Students ---");
@@ -161,6 +163,7 @@ public class StudentManagementSystem {
     
     /**
      * Delete a student by ID
+     * Feature implemented by Hasaan Ahmed
      */
     private static void deleteStudentById() {
         System.out.println("\n--- Delete Student by ID ---");
